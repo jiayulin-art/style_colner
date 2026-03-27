@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/style_cloner" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>

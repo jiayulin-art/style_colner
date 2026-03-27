@@ -1,0 +1,16 @@
+# 忽略 Python 自動產生的暫存編譯檔
+__pycache__/
+*.pyc
+
+# 忽略編譯後的資源檔（讓使用者下載後自行編譯較佳）
+resources.py
+
+# 忽略開發工具的設定檔
+.pylintrc
+.pb_tool.cfg
+scripts/
+test/
+
+# 忽略系統縮圖檔
+Thumbs.db
+.DS_Store
